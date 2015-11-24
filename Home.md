@@ -1,2 +1,3 @@
-Welcome to the typo3-tmpl_ipoa wiki!
-sdf
+Hier finden Sie als Redakteur Tipps zum Umgang mit dem Backend (BE) für die Informationsplattform Open Access (IPOA).
+
+* [[Open-Access-Tage|OA-Tage]]
