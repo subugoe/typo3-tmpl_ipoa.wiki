@@ -1,0 +1,2 @@
+Hier finden Sie als Redakteur Tipps zum Umgang mit dem Backend (BE) für die Informationsplattform Open Access (IPOA).
+
