@@ -1,1 +1,1 @@
-Welcome to the typo3-tmpl_ipoa wiki!
+Hinweise zur redaktionellen Arbeit mit IPOA.
