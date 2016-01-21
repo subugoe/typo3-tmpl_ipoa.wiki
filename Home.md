@@ -8,6 +8,6 @@ Problem sind lange Überschriften.
 Durch einfügen eines HTML-Zeichen kann man als Redakteur vorgeben, wo ggf. ein Wort getrennt werden soll. 
 `&shy;`
 
-![richtig](https://www.dropbox.com/s/hhdiha0qm3pz717/Bildschirmfoto%202016-01-21%20um%2010.12.27.png?dl=0)
+![richtig](https://raw.githubusercontent.com/dbeucke/screenshots/master/Bildschirmfoto%202016-01-21%20um%2010.12.27.png)
 
 
